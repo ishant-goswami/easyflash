@@ -1,40 +1,34 @@
 # EasyFlash
 
-Create bootable USB drives from ISO images on Linux. Built with Tauri 2, Rust, React and TypeScript.
+Create bootable USB drives from ISO images on Linux. Built with Tauri 2, Rust, React, and TypeScript.
 
-> **Beta.** Writing **erases the whole USB drive**. Check the drive name and size before you confirm.
+> **Beta:** writing erases the selected USB drive. Check its name and size, and back up its contents before you confirm.
 
 ## Features
-- Detects removable USB drives and shows live write activity.
-- Linux images: direct copy, with optional read-back verification.
-- Windows installer images: FAT32, large `install.wim` splitting, UEFI boot, and BIOS boot with MBR.
-- Write history and a diagnostic log.
 
-## Status
-On one PC, Ubuntu booted through UEFI and BIOS, and Windows setup started through UEFI, UEFI CSM, BIOS (MBR), and GPT. Each path passed two runs. Results on other computers are not confirmed; cancellation, removal during writing, and clean-system installation still need testing. See [testing](docs/TESTING.md).
+- Detects removable USB drives and shows live write progress.
+- Writes Linux images directly, with optional read-back verification.
+- Creates Windows installer drives with FAT32 formatting, large `install.wim` splitting, and BIOS/UEFI options.
+- Keeps local write history and a diagnostic log. The log may include the selected image path.
+
+## Testing status
+
+On one PC, Ubuntu booted through UEFI and BIOS, and Windows setup started through UEFI, UEFI CSM, BIOS (MBR), and GPT. Each path passed two runs. Other computers are not confirmed. Cancel during writing, drive removal during writing, and clean-system installation remain untested.
 
 ## Limitations
+
 - Images without a raw disk boot record use the Windows installer path, which checks for Windows installer files before writing.
 - Compressed images and `.dmg` files are not supported.
 - Secure Boot may block some Linux images.
-- Booting is confirmed on one PC only. See [testing](docs/TESTING.md).
 
-## Install
-Download the `.deb` from the Releases page (see [INSTALL.md](INSTALL.md)), then:
+## Download and install
 
-    sudo apt install ./<downloaded-file>.deb
+Download [EasyFlash 2.0.0 beta 1 for 64-bit Debian/Ubuntu](https://github.com/ishant-goswami/easyflash/releases/tag/v2.0.0-beta.1), then install the downloaded file:
 
-## Build from source
-Requires Ubuntu or Debian, Node.js 20+ and Rust ([rustup](https://rustup.rs)).
-
-    sudo apt install libwebkit2gtk-4.1-dev build-essential curl wget file libssl-dev libxdo-dev libayatana-appindicator3-dev librsvg2-dev
-    sudo apt install udisks2 pkexec wimtools dosfstools fdisk grub-pc-bin grub2-common
-    npm install
-    npm run tauri dev                      # development
-    npm run tauri build -- --bundles deb   # installer
-
-## Documentation
-[Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Changelog](CHANGELOG.md)
+```bash
+sudo apt install ./EasyFlash_2.0.0_amd64.deb
+```
 
 ## License
-Free for noncommercial use under [PolyForm Noncommercial 1.0.0](LICENSE). Guides, videos and forum posts are welcome. Selling EasyFlash needs my written permission.
+
+EasyFlash is available for noncommercial use under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/), with additional permission for guides, videos, and forum posts, including ad-supported posts. Selling EasyFlash or including it in a paid product or service requires written permission.
