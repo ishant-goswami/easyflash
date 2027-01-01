@@ -4,7 +4,7 @@ Make bootable USB drives from ISO images on Linux in a few clicks. No terminal c
 
 ## ⬇️ Download EasyFlash setup
 
-### [Download the EasyFlash 2.0.0 setup file (.deb)](https://github.com/ishant-goswami/easyflash/releases/download/v2.0.0-beta.1/EasyFlash_2.0.0_amd64.deb)
+### [Download the EasyFlash 2.0.0 setup file (.deb)](https://github.com/ishant-goswami/easyflash/releases/download/v2.0.0/EasyFlash_2.0.0_amd64.deb)
 
 > **Beta:** writing erases the selected USB drive. Check its name and size, and back up its contents before you confirm.
 
@@ -32,7 +32,7 @@ These commands are for Debian and Ubuntu based distributions. They download the 
 ```bash
 mkdir -p ~/Downloads
 cd ~/Downloads
-curl -fL "https://github.com/ishant-goswami/easyflash/releases/download/v2.0.0-beta.1/EasyFlash_2.0.0_amd64.deb" -o EasyFlash_2.0.0_amd64.deb
+curl -fL "https://github.com/ishant-goswami/easyflash/releases/download/v2.0.0/EasyFlash_2.0.0_amd64.deb" -o EasyFlash_2.0.0_amd64.deb
 sudo apt install ./EasyFlash_2.0.0_amd64.deb
 easyflash
 ```
