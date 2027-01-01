@@ -25,11 +25,13 @@ On one PC, Ubuntu booted through UEFI and BIOS, and Windows setup started throug
 
 ### ⬇️ [Download EasyFlash 2.0.0 (.deb)](https://github.com/ishant-goswami/easyflash/releases/download/v2.0.0-beta.1/EasyFlash_2.0.0_amd64.deb)
 
-For Debian or Ubuntu, install the downloaded file:
+After downloading, install it from the Downloads folder:
 
 ```bash
-sudo apt install ./EasyFlash_2.0.0_amd64.deb
+sudo apt install ~/Downloads/EasyFlash_2.0.0_amd64.deb
 ```
+
+If your browser saved the file somewhere else, replace `~/Downloads/` with that folder's path.
 
 ## License
 
