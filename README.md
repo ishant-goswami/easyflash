@@ -21,27 +21,27 @@ On one PC, Ubuntu booted through UEFI and BIOS, and Windows setup started throug
 - Compressed images and `.dmg` files are not supported.
 - Secure Boot may block some Linux images.
 
-## Download and install
+## Download, install, and launch
 
-### ⬇️ [Download EasyFlash 2.0.0 (.deb)](https://github.com/ishant-goswami/easyflash/releases/download/v2.0.0-beta.1/EasyFlash_2.0.0_amd64.deb)
-
-After downloading, install it from the Downloads folder:
+These commands are for Debian and Ubuntu based distributions. They download the installer, install EasyFlash as a desktop application, and launch it:
 
 ```bash
-sudo apt install ~/Downloads/EasyFlash_2.0.0_amd64.deb
+mkdir -p ~/Downloads
+cd ~/Downloads
+curl -fL "https://github.com/ishant-goswami/easyflash/releases/download/v2.0.0-beta.1/EasyFlash_2.0.0_amd64.deb" -o EasyFlash_2.0.0_amd64.deb
+sudo apt install ./EasyFlash_2.0.0_amd64.deb
+easyflash
 ```
 
-If your browser saved the file somewhere else, replace `~/Downloads/` with that folder's path.
+After installation, you can also open **EasyFlash** from your applications menu.
 
 ## Clone the repository
 
-Cloning only downloads the repository files; it does not download or install the app. To clone the repository:
+Cloning downloads repository files, not the app. To clone the repository:
 
 ```bash
 git clone https://github.com/ishant-goswami/easyflash.git
 ```
-
-To get the app, download and install the `.deb` from the link above.
 
 ## License
 
