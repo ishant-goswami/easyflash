@@ -33,6 +33,16 @@ sudo apt install ~/Downloads/EasyFlash_2.0.0_amd64.deb
 
 If your browser saved the file somewhere else, replace `~/Downloads/` with that folder's path.
 
+## Clone the repository
+
+To clone this GitHub repository and its README:
+
+```bash
+git clone https://github.com/ishant-goswami/easyflash.git
+```
+
+The installer is available from the download link above.
+
 ## License
 
 EasyFlash is available for noncommercial use under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/), with additional permission for guides, videos, and forum posts, including ad-supported posts. Selling EasyFlash or including it in a paid product or service requires written permission.
