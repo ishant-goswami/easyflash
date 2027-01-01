@@ -35,13 +35,13 @@ If your browser saved the file somewhere else, replace `~/Downloads/` with that 
 
 ## Clone the repository
 
-To clone this GitHub repository and its README:
+Cloning only downloads the repository files; it does not download or install the app. To clone the repository:
 
 ```bash
 git clone https://github.com/ishant-goswami/easyflash.git
 ```
 
-The installer is available from the download link above.
+To get the app, download and install the `.deb` from the link above.
 
 ## License
 
