@@ -1,6 +1,6 @@
 # EasyFlash
 
-Create bootable USB drives from ISO images on Linux. Built with Tauri 2, Rust, React, and TypeScript.
+Make bootable USB drives from ISO images on Linux in a few clicks. No terminal commands or technical setup required: choose an image, select a USB drive, review, and write. Built with Tauri 2, Rust, React, and TypeScript.
 
 ## ⬇️ Download EasyFlash setup
 
